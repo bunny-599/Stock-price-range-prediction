@@ -1,0 +1,11 @@
+yfinance
+pandas
+numpy
+ta
+scikit-learn
+xgboost
+google-generativeai
+python-dotenv
+streamlit
+plotly
+textblob
